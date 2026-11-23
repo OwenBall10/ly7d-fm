@@ -1,0 +1,5 @@
+{
+    "name": "Ly7d.Cat",
+    "rootNamespace": "Ly7d.Cat",
+    "references": ["Unity.InputSystem"]
+}
