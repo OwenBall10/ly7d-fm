@@ -1,0 +1,17 @@
+{
+    "id": "cat",
+    "lines": [
+        {
+            "speakerId": "cat",
+            "text": "Hi my name is cat, I am a cat with no legs. I am a loaf"
+        },
+        {
+            "speakerId": "cat",
+            "text": "Press Space or click while I'm speaking to reveal the rest of a line. Press again when you're ready to continue."
+        },
+        {
+            "speakerId": "cat",
+            "text": "Oh yeah!"
+        }
+    ]
+}

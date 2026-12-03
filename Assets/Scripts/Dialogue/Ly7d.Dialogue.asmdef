@@ -1,0 +1,5 @@
+{
+    "name": "Ly7d.Dialogue",
+    "rootNamespace": "Ly7d.Dialogue",
+    "references": ["Unity.InputSystem", "Unity.TextMeshPro", "UnityEngine.UI"]
+}

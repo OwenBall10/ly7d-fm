@@ -103,8 +103,9 @@ InitTestScene*.unity*
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
 
-# Local cat movement tests and generated validation fixtures
+# Tests
 /Assets/Tests/
+/Assets/Dialogue/Tests/
 
 # UI Toolkit auto generated files
 /UIElementsSchema/

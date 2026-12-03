@@ -106,6 +106,7 @@ GameObject:
   - component: {fileID: 6724354088731319883}
   - component: {fileID: 8885827115089306039}
   - component: {fileID: 5353834878866448304}
+  - component: {fileID: 4226574572356118221}
   m_Layer: 0
   m_Name: CatPlayer
   m_TagString: Player
@@ -206,6 +207,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Ly7d.Cat::Ly7d.Cat.CatPlayerInput
   inputActions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   moveActionPath: Player/Move
+  interactActionPath: Player/Interact
 --- !u!114 &8885827115089306039
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -283,3 +285,16 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &4226574572356118221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3147617056964335778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5d1fbd7b3ab441ca4cfc802a9b51207, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Ly7d.Cat::Ly7d.Cat.CatDialogueInteractor
+  dialogueController: {fileID: 0}

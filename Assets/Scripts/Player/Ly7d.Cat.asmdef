@@ -1,5 +1,5 @@
 {
     "name": "Ly7d.Cat",
     "rootNamespace": "Ly7d.Cat",
-    "references": ["Unity.InputSystem"]
+    "references": ["Unity.InputSystem", "Ly7d.Dialogue"]
 }

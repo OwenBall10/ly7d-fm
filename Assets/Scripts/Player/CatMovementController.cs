@@ -14,7 +14,7 @@ namespace Ly7d.Cat
 
         public CatMovementData Data => movementData;
         public Vector2 Velocity => body != null ? body.linearVelocity : Vector2.zero;
-        public Vector2 Intent => motor?.Intent ?? Vector2.zero;
+        public Vector2 Intent => isActiveAndEnabled ? motor?.Intent ?? Vector2.zero : Vector2.zero;
 
         private void Awake()
         {

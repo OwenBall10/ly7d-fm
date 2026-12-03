@@ -8,11 +8,15 @@ namespace Ly7d.Cat
     {
         [SerializeField] private InputActionAsset inputActions;
         [SerializeField] private string moveActionPath = "Player/Move";
+        [SerializeField] private string interactActionPath = "Player/Interact";
         private InputActionAsset runtimeActions;
         private InputAction moveAction;
+        private InputAction interactAction;
         private bool hasFocus = true;
 
         public Vector2 Intent { get; private set; }
+        public bool InteractPressedThisFrame => isActiveAndEnabled && hasFocus &&
+            interactAction != null && interactAction.WasPressedThisFrame();
 
         private void Update()
         {
@@ -31,6 +35,7 @@ namespace Ly7d.Cat
             // Own our action state: disabling this cat cannot disable another listener's actions.
             runtimeActions = Instantiate(inputActions);
             moveAction = runtimeActions.FindAction(moveActionPath, false);
+            interactAction = runtimeActions.FindAction(interactActionPath, false);
             if (moveAction == null)
             {
                 Debug.LogError($"Missing cat movement action: {moveActionPath}", this);
@@ -38,10 +43,15 @@ namespace Ly7d.Cat
             }
         }
 
-        private void OnEnable() => moveAction?.Enable();
+        private void OnEnable()
+        {
+            moveAction?.Enable();
+            interactAction?.Enable();
+        }
         private void OnDisable()
         {
             moveAction?.Disable();
+            interactAction?.Disable();
             Intent = Vector2.zero;
         }
         private void OnApplicationFocus(bool focused)
