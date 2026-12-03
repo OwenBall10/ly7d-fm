@@ -25,6 +25,7 @@
 
 # Recordings can get excessive in size
 /[Rr]ecordings/
+/ly7d_Web
 
 # Uncomment this line if you wish to ignore the asset store tools plugin
 # /[Aa]ssets/AssetStoreTools*
@@ -110,3 +111,10 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# WebGL / Burst build artifacts outside build output folder
+/Data/
+/Data.meta
+
+# Unity Interactive Tutorials / local package onboarding state
+/ProjectSettings/Packages/com.unity.learn.iet-framework/Settings.json

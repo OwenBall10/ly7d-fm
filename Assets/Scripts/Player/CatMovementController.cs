@@ -15,10 +15,6 @@ namespace Ly7d.Cat
         public CatMovementData Data => movementData;
         public Vector2 Velocity => body != null ? body.linearVelocity : Vector2.zero;
         public Vector2 Intent => motor?.Intent ?? Vector2.zero;
-        public CatMovementPhase Phase => motor?.Phase ?? CatMovementPhase.Idle;
-        public float PhaseProgress => motor?.PhaseProgress ?? 0f;
-        public float NormalizedSpeed => movementData == null ? 0f
-            : Mathf.Clamp01(Velocity.magnitude / Mathf.Max(0.01f, movementData.MaxCruiseSpeed));
 
         private void Awake()
         {
@@ -43,7 +39,6 @@ namespace Ly7d.Cat
         private void OnDisable()
         {
             externalIntent = Vector2.zero;
-            motor?.Reset();
             if (body != null) body.linearVelocity = Vector2.zero;
         }
     }
